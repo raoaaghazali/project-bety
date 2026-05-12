@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>compare</title>
+
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="icon" href="imges/logo.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <!-- start header -->
+    <header>
+        <div class="top-header d-flex align-items-center ">
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 col-md-4">
+                        <a href="">
+                            <img width="130px" height="65px" src="imges/logo.png" alt="logo">
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-4 py-3">
+                        <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه">
+                    </div>
+                    <div class="col-md-4 left-header d-flex align-items-center d-none d-lg-flex justify-content-end">
+                        <!-- d-none هي لاحذف الايقوانات من الجوال
+                     d-lg-flex  هي لاستعادة الايقونات ع الابتوب فقط -->
+                        <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+                            <span>السلة</span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+                        <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+                            <span>الدخول</span>
+                            <i class="fa-solid fa-user"></i>
+                        </a>
+                        <a href="">
+                            <span>المفضلة</span>
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="buttom-header">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container">
+                    <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                    <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+
+                    <div>
+                        <button class="navbar-toggler menu-icon" data-bs-toggle="offcanvas" href="#cart" type="button">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                        <button class="navbar-toggler menu-icon" data-bs-toggle="offcanvas" href="#login" type="button">
+                            <i class="fa-solid fa-user"></i>
+                        </button>
+                    </div>
+
+
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">لابتوبات</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">جوالات</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">سماعات بلوتوث</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">سماعات رأس</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">ساعات ذكية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">فأرة حاسوب</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+                </div>
+
+            </nav>
+        </div>
+
+    </header>
+    <!-- end header -->
+
+
+
+
+
+
+
+
+<!-- start compare -->
+
+<div class="compare-page-container">
+   
+
+    <div class="compare-wrapper">
+        <table class="compare-main-table">
+            <thead>
+                <tr>
+                    <th class="sticky-col"></th>
+                    <td>
+                        <div class="product-top-info">
+                            <div class="img-placeholder">
+                                <img src="imges/categories/3.jpg" alt="img">
+                                <button class="remove-item">×</button>
+                            </div>
+                            <h5>طعام قطط Applaws</h5>
+                            <button class="add-to-cart-btn">إضافة إلى السلة </button>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="product-top-info">
+                            <div class="img-placeholder">
+                                <img src="imges/categories/8.jpg" alt="">
+                                <button class="remove-item">×</button>
+                            </div>
+                            <h5>طعام كلاب Pedigree</h5>
+                            <button class="add-to-cart-btn">إضافة إلى السلة </button>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="product-top-info">
+                            <div class="img-placeholder">
+                                <img src="imges/categories/1.jpg" alt="">
+                                <button class="remove-item">×</button>
+                            </div>
+                            <h5>طعام قطط Meow Mix</h5>
+                            <button class="add-to-cart-btn disabled-btn" >غير متوفر</button>
+                        </div>
+                    </td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="row-highlight">
+                    <td class="sticky-col">تقييم العملاء:</td>
+                    <td style="color: #F97315;">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                         <span class="review-count">(150)</span></td>
+                    <td style="color: #F97315;">
+                        
+                        
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i> <span class="review-count">(90)</span></td>
+                    <td style="color: #F97315;">
+                        
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i> <span class="review-count">(210)</span></td>
+                </tr>
+                <tr>
+                    <td class="sticky-col">السعر:</td>
+                    <td class="price-val">$250.00</td>
+                    <td class="price-val">$250.00</td>
+                    <td class="price-val">$150.00</td>
+                </tr>
+                <tr>
+                    <td class="sticky-col">الماركة:</td>
+                    <td>Applaws</td>
+                    <td>Pedigree</td>
+                    <td>Meow Mix</td>
+                </tr>
+                <tr>
+                    <td class="sticky-col">حالة المخزن:</td>
+                    <td class="in-stock">متوفر</td>
+                    <td class="in-stock">متوفر</td>
+                    <td class="out-stock">غير متوفر</td>
+                </tr>
+                <tr>
+                    <td class="sticky-col">الوزن:</td>
+                    <td>2 kg</td>
+                    <td>3 kg</td>
+                    <td>1.5 kg</td>
+                </tr>
+                <tr>
+                    <td class="sticky-col">النوع:</td>
+                    <td>طعام جاف خالٍ من الحبوب</td>
+                    <td>وجبة كاملة للجرو الصغير</td>
+                    <td>مخصص للقطط المنزلية</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- end compare -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- login -->
+
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="login">تسجيل الدخول</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+
+            <div class="mini-login">
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">اسم المستخدم أو البريد </label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">كلمة المرور</label>
+                        <input type="password" class="form-control" id="password">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">تذكر بياناتي</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+                </form>
+                <div class="alert alert-danger my-3 text-center">
+                    <a href="">انقر هنا في حال نسيت كلمة المرور</a>
+                </div>
+                <hr>
+                <div class="text-center mt-3">
+                    <i class="fa-regular fa-user fa-5x"></i>
+                    <p>لا يوجد لديك حساب؟؟</p>
+                    <a href="" class="btn btn-danger w-100 text-white">إنشاء حساب جديد</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="JS/bootstrap.js"></script>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

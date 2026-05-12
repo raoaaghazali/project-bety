@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wishlist</title>
+
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="icon" href="imges/logo.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <!-- start header -->
+    <header>
+        <div class="top-header d-flex align-items-center ">
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 col-md-4">
+                        <a href="">
+                            <img width="130px" height="65px" src="imges/logo.png" alt="logo">
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-4 py-3">
+                        <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه">
+                    </div>
+                    <div class="col-md-4 left-header d-flex align-items-center d-none d-lg-flex justify-content-end">
+                        <!-- d-none هي لاحذف الايقوانات من الجوال
+                     d-lg-flex  هي لاستعادة الايقونات ع الابتوب فقط -->
+                        <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+                            <span>السلة</span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+                        <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+                            <span>الدخول</span>
+                            <i class="fa-solid fa-user"></i>
+                        </a>
+                        <a href="">
+                            <span>المفضلة</span>
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="buttom-header">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container">
+                    <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                    <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+
+                    <div>
+                        <button class="navbar-toggler menu-icon" data-bs-toggle="offcanvas" href="#cart" type="button">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                        <button class="navbar-toggler menu-icon" data-bs-toggle="offcanvas" href="#login" type="button">
+                            <i class="fa-solid fa-user"></i>
+                        </button>
+                    </div>
+
+
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">لابتوبات</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">جوالات</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">سماعات بلوتوث</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">سماعات رأس</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">ساعات ذكية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Gategory.html">فأرة حاسوب</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+                </div>
+
+            </nav>
+        </div>
+
+    </header>
+    <!-- end header -->
+
+
+<div class="pety-list-wrapper" dir="rtl">
+    <table class="pety-table">
+        <thead>
+            <tr>
+                <th>المنتجات</th>
+                <th>السعر</th>
+                <th>حالة المخزن</th>
+                <th>الإجراءات</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <div class="pety-product-item">
+                        <img src="imges/categories/8.jpg" alt="Pedigree">
+                        <div class="pety-info">
+                            <h3>طعام كلاب Pedigree</h3>
+                            <p>طعام جاف شهير جداً متوفر بكثرة مخصص للكلاب البالغة</p>
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <div class="pety-price">
+                      
+                        <span class="new-price">250$</span>
+                    </div>
+                </td>
+                <td><span class="pety-status in">متوفر</span></td>
+                <td>
+                    <button class="pety-btn-add">إضافة إلى السلة </button>
+                </td>
+                <td><button class="pety-remove"><i class="fa-regular fa-circle-xmark"></i></button></td>
+            </tr>
+
+            <tr>
+                <td>
+                    <div class="pety-product-item">
+                        <img src="imges/categories/7.jpg" alt="Royal Canin">
+                        <div class="pety-info">
+                            <h3>طعام Royal Canin</h3>
+                            <p>من أجود أنواع طعام الكلاب مخصص لجراء السلالات الكبيرة</p>
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <div class="pety-price">
+                        <span class="new-price">230$</span>
+                    </div>
+                </td>
+                <td><span class="pety-status in">متوفر</span></td>
+                <td>
+                    <button class="pety-btn-add">إضافة إلى السلة </button>
+                </td>
+                <td><button class="pety-remove"><i class="fa-regular fa-circle-xmark"></i></button></td>
+            </tr>
+
+            <tr>
+                <td>
+                    <div class="pety-product-item">
+                        <img src="imges/categories/1.jpg" alt="Carnaval">
+                        <div class="pety-info">
+                            <h3>طعام قطط Meow Mix</h3>
+                            <p>طعام جاف مخصص للقطط التي تعيش داخل المنزل</p>
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <div class="pety-price">
+                        <span class="new-price">150$</span>
+                    </div>
+                </td>
+                <td><span class="pety-status out">غير متوفر</span></td>
+                <td>
+                    <button class="pety-btn-disabled">إضافة إلى السلة</button>
+                </td>
+                <td><button class="pety-remove"><i class="fa-regular fa-circle-xmark"></i></button></td>
+            </tr>
+             <tr>
+                <td>
+                    <div class="pety-product-item">
+                        <img src="imges/categories/18.jpg" alt="Royal Canin">
+                        <div class="pety-info">
+                            <h3>مكافآت قطع من Petrina</h3>
+                            <p>سناك كريمي بنكهة الدجاج يُعطى للقطط لفتح الشهية</p>
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <div class="pety-price">
+                        <span class="new-price">230$</span>
+                    </div>
+                </td>
+                <td><span class="pety-status in">متوفر</span></td>
+                <td>
+                    <button class="pety-btn-add">إضافة إلى السلة </button>
+                </td>
+                <td><button class="pety-remove"><i class="fa-regular fa-circle-xmark"></i></button></td>
+            </tr>
+             <tr>
+                <td>
+                    <div class="pety-product-item">
+                        <img src="imges/categories/16.jpg" alt="Royal Canin">
+                        <div class="pety-info">
+                            <h3>طعام كلاب من Tailor</h3>
+                            <p>مكوناتها طبيعية وخالية من الحبوب لسهولة الهضم</p>
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <div class="pety-price">
+                        <span class="new-price">100$</span>
+                    </div>
+                </td>
+                <td><span class="pety-status in">متوفر</span></td>
+                <td>
+                    <button class="pety-btn-add">إضافة إلى السلة </button>
+                </td>
+                <td><button class="pety-remove"><i class="fa-regular fa-circle-xmark"></i></button></td>
+            </tr>
+             <tr>
+                <td>
+                    <div class="pety-product-item">
+                        <img src="imges/categories/12.jpg" alt="Royal Canin">
+                        <div class="pety-info">
+                            <h3>Horayra</h3>
+                            <p>منتج عربي شهير مخصص للقطط البالغة بنكهة الدجاج</p>
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <div class="pety-price">
+                        <span class="new-price">130$</span>
+                    </div>
+                </td>
+                <td><span class="pety-status in">متوفر</span></td>
+                <td>
+                    <button class="pety-btn-add">إضافة إلى السلة </button>
+                </td>
+                <td><button class="pety-remove"><i class="fa-regular fa-circle-xmark"></i></button></td>
+            </tr>
+             
+             
+        </tbody>
+    </table>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <!-- login -->
+
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="login">تسجيل الدخول</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+
+            <div class="mini-login">
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">اسم المستخدم أو البريد </label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">كلمة المرور</label>
+                        <input type="password" class="form-control" id="password">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">تذكر بياناتي</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+                </form>
+                <div class="alert alert-danger my-3 text-center">
+                    <a href="">انقر هنا في حال نسيت كلمة المرور</a>
+                </div>
+                <hr>
+                <div class="text-center mt-3">
+                    <i class="fa-regular fa-user fa-5x"></i>
+                    <p>لا يوجد لديك حساب؟؟</p>
+                    <a href="" class="btn btn-danger w-100 text-white">إنشاء حساب جديد</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="JS/bootstrap.js"></script>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

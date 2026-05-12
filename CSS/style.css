@@ -1,0 +1,941 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Lora:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+
+:root {
+    --primary-orange: #F97316;
+    --secondary-blue: #2BB3C0;
+    --accent-green: #6CC24A;
+    --text-brown: #6B3E2E;
+    --light-bg: #F8FAFC;
+}
+
+body {
+    font-family: cairo !important;
+   
+  background-color: var(--white);
+    margin: 0;
+    padding: 0;
+    direction: rtl; /* يدعم اللغة العربية */
+    color: #333;
+}
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    text-decoration: none !important;
+    color: black !important;
+}
+
+.top-header {
+    background-color: var(--maincolor);
+
+}
+
+.left-header a {
+    margin-left: 20px;
+    border-left: 1px solid black;
+    padding-left: 15px;
+    transition: all 0.3s;
+}
+
+.left-header a:hover {
+    color: var(--secondaryColor) !important;
+}
+
+.menu-icon {
+    border-radius: 3px !important;
+    box-shadow: none !important;
+
+}
+
+.nav-link {
+    font-weight: bold !important;
+
+}
+
+.buttom-header {
+    box-shadow: 3px 3px 3px #ccc;
+}
+
+/* start categories */
+.categories {
+    margin-top: 50px;
+}
+
+.cat img {
+    transition: all 0.3 s;
+}
+
+.cat:hover img {
+    scale: 1.1;
+}
+
+.section-title {
+    margin-bottom: 30px;
+    font-family: cairo;
+    font-weight: bold;
+}
+
+/* end categories */
+
+
+
+
+
+
+
+
+
+/* start products */
+.products {
+    margin-top: 70px;
+}
+
+.products-info {
+    padding: 10px;
+    
+}
+.products-info p {
+    font-size: 15px; /* تكبير بسيط للقراءة */
+    color: var(--text-brown);
+    line-height: 1.6;
+}
+
+
+.products-info h5 {
+        font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+     color: black;
+
+}
+
+.products-info h3 {
+        font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: black;
+}
+
+.stars i {
+    color: var(--primary-orange); /* النجوم برتقالية دائماً */
+    font-size: 18px;
+}
+
+.price :first-child {
+       color: var(--accent-green); /* السعر بالأخضر كما في التصميم */
+    margin-left: 20px;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+
+
+/* حركة بسيطة عند تمرير الماوس على اسم المنتج */
+.products-info h3:hover {
+    color: #F97316 !important;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.products-info h5:hover {
+    color: #F97316 !important;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.quick-icons {
+    position: absolute;
+    background-color: transparent;
+    right: -35px;
+    top: 15px;
+    height: 150px;
+    width: 35px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    transition: 0.3s;
+}
+.quick-icons i {
+    font-size: 18px;
+    color: #2BB3C0 !important;
+  
+}
+.quick-icons i:hover {
+    color: #1e8a94 !important; 
+    transform: scale(1.2); 
+}
+
+.products:hover .quick-icons {
+    right: 0;
+}
+
+
+
+
+
+
+/* تنسيق الحاوية الرئيسية للمسار */
+.breadcrumb {
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    gap: 10px; 
+    padding: 20px 0;
+}
+
+/* تحويل الروابط إلى مربعات مثل أزرار التبويب */
+.breadcrumb-item a {
+    background-color: #f8f9fa;
+    color: #000000 !important;
+    padding: 8px 20px;
+    border-radius: 8px; 
+    text-decoration: none;
+    font-family: 'Cairo', sans-serif;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+/* تأثير الهوفر: المربع برتقالي والنص أبيض */
+.breadcrumb-item a:hover {
+    background-color: #f97316 !important; 
+    color: #ffffff !important; 
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(249, 115, 22, 0.2); 
+}
+
+/* الكلمة النشطة (الأخيرة) تكون ملونة بالأزرق دائماً مثل Tabs */
+.breadcrumb-item.active {
+    background-color: #2BB3C0 !important; /
+    color: #ffffff  !important ;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* إخفاء الفواصل (/) لأننا نستخدم نظام المربعات الآن */
+.breadcrumb-item + .breadcrumb-item::before {
+    content: none !important;
+}
+
+
+
+
+
+/* تنسيق التبويبات (Tabs) الافتراضي */
+.nav-tabs .nav-item .nav-link {
+    color: #000000 !important; 
+    font-family: 'Cairo', sans-serif;
+    font-weight: 600;
+    border: 1px solid transparent; 
+    transition: all 0.3s ease-in-out;
+    margin: 0 5px;
+    border-radius: 5px; 
+}
+
+/* تأثير الهوفر (عند تمرير الماوس) */
+.nav-tabs .nav-item .nav-link:hover {
+    background-color: #f97316 !important;
+    color: #ffffff !important; 
+    border-color: #f97316 !important;
+    transform: translateY(-2px); 
+}
+
+.nav-tabs .nav-item .nav-link.active {
+    background-color: #2BB3C0 !important; 
+    color: #ffffff !important;
+    border: none;
+}
+
+
+
+/* --- تنسيقات خاصة للجوال (شاشات أقل من 768px) --- */
+@media screen and (max-width: 768px) {
+    
+    /* 1. جعل الحاوية تعرض عنصرين بجانب بعضهما */
+    .row { 
+        display: flex;
+        flex-wrap: wrap;
+        margin-right: -5px;
+        margin-left: -5px;
+    }
+
+    /* 2. تحديد عرض بطاقة المنتج لتكون 50% من الشاشة */
+    .products {
+        flex: 0 0 50%;
+        max-width: 50%;
+        padding: 5px; /* تقليل المسافات الجانبية */
+        margin-top: 20px; /* تقليل الفراغ العلوي في الجوال */
+    }
+
+    /* 3. تصغير الخطوط لتناسب الشاشة الصغيرة */
+    .products-info h3 {
+        font-size: 14px !important; /* اسم المنتج */
+    }
+    
+    .products-info h5 {
+        font-size: 16px !important; /* اسم الماركة */
+    }
+
+    .products-info p {
+        font-size: 12px !important; /* الوصف */
+        line-height: 1.4;
+    }
+
+    /* 4. تعديل حجم السعر والنجوم */
+    .price :first-child {
+        font-size: 1.1rem !important;
+        margin-left: 10px;
+    }
+
+    .stars i {
+        font-size: 14px !important;
+    }
+
+    /* 5. جعل الصور متناسقة الحجم داخل المربع */
+    .card img {
+        height: 130px !important;
+        object-fit: contain;
+    }
+
+    /* 6. تحسين شكل الزر في الجوال */
+    .btn-orange {
+        font-size: 12px !important;
+        padding: 8px 5px !important;
+    }
+}
+
+
+/* end products */
+
+
+
+
+
+
+
+
+
+
+
+/* تغيير لون أيقونة السهم (السابق والتالي) للأسود */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+
+    filter: invert(1);
+    opacity: 0.5; 
+}
+
+.new-products {
+    background-color: #eee;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.btn-quantily button {
+    border: 1px solid #eee;
+}
+
+.btn-quantily button:hover {
+    border: 1px solid #ccc;
+}
+
+.btn-quantily button:active {
+    border: 1px solid #ccc !important;
+}
+
+@media (max-width: 768px) {
+    .add-btn button {
+        font-size: 13px !important;
+
+    }
+}
+
+.mini-card {
+    background-color: #eee;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 1px;
+}
+
+.mini-card img {
+    border-radius: 5px;
+}
+
+.btn-quantily-mini button {
+    background-color: white !important;
+    border: 1px solid #ccc;
+}
+.row-min-card{
+    padding-bottom: 20px;
+    border-bottom: 2px dashed rgb(228, 191, 6);
+}
+#cart .offcanvas-body {
+  overflow-x: hidden; /* إخفاء الشريط الأفقي */
+  overflow-y: auto;   /* إظهار الشريط العمودي فقط عند الحاجة */
+  /* max-height: 80vh;   تحديد أقصى ارتفاع لتجنب التمدد الزائد */
+}
+.mini-login{
+    border: 1px dashed #ccc;
+    padding: 6px;
+    border-radius: 2px;
+}
+.week-products{
+    padding-top: 50px;
+   
+}
+.product-sm{
+    border-radius: 5px;
+     background-color: #eeeeee87;
+     padding: 5px;
+     border: 1px dashed #9c9b9b62; ;
+     overflow: hidden !important;
+}
+.product-sm:hover img{
+    rotate: 10deg;
+}
+.product-sm img{
+border-radius: 5px;
+transition: all o.3s;
+}
+.product-sm .product-info :first-child{
+    font-weight: bold;
+}
+.product-sm .product-info :last-child{
+    font-weight: bold;
+    color: red;
+    margin-right: 10px;
+}
+
+.mini-title{
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+.ad img{
+
+    transition: 0.3s;
+}
+.ad:hover img{
+    scale: 1.1;
+   
+}
+.ad{
+    border-radius: 10px !important;
+    cursor: pointer;
+}
+.ads{
+    background-color: #eee;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.ad .overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.384);
+    z-index: 100 !important;
+}
+.ad .ad-info{
+    position:absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    z-index: 101 !important;
+}
+.ad .ad-info h3{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Almarai;
+}
+.ad .ad-info p{
+      color: white;
+}
+
+
+
+
+
+.carousel-images{
+    position: absolute !important;
+    bottom: -150px !important;
+ 
+    
+}
+.img-slider{
+    width: 100px !important;
+    height: 100px !important;
+    border-radius: 15px;
+    border: 1px dashed #ccc;
+   
+}
+.review-title{
+font-size: 20px;
+font-weight: bold;
+font-family: Almarai;
+}
+
+.review-section{
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* start Bunner */
+
+.bunner{
+  background-image: url(../imges/categories/ال.jpg);
+  background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    border-bottom: 2px solid var(--secondaryColor);
+        height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Gategory-title{
+    color: white;
+    font-family: Almarai;
+    font-weight: bold;
+    font-size:  35px;
+    text-align: center;
+}
+
+.btn-orange {
+    background-color: #F97316 !important;
+    color: #ffffff !important; /* هذا سيجعل النص أبيض دائماً */
+    transition: 0.3s;
+}
+
+/* للتأكد من بقاء اللون أبيض حتى عند تقريب الماوس */
+.btn-orange:hover {
+    background-color: #ea580c !important; 
+    color: #ffffff !important; 
+}
+.filter-section{
+    background-color: #eee;
+    padding:10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+.filter-title{
+    font-family: Almarai;
+    font-weight: bold;
+    font-size: 22px;
+    
+}
+/* end Bunner */
+
+
+
+/* start compare */
+تنسيق الحاوية الرئيسية واللوجو */
+.compare-page-container {
+    width: 100%;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    padding: 40px 20px;
+    background-color: var(--white);
+}
+
+.logo-brand {
+    color: var( --primary-orange);
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.page-title {
+    text-align: center;
+    color: var(--text-brown);
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+.logo-brand, .page-title {
+    text-align: center;
+    width: 100%;
+}
+
+/*  تنسيق جدول المقارنة */
+
+.compare-wrapper {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-radius: 15px;
+    overflow-x: auto;
+    border: 1px solid #f1f1f1;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+
+.compare-main-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+    background-color: white;
+}
+
+/* تنسيق الخلايا */
+.compare-main-table th, 
+.compare-main-table td {
+    padding: 20px 15px;
+    border-bottom: 1px solid #f1f1f1;
+    text-align: center;
+    vertical-align: middle;
+}
+
+
+.sticky-col {
+    background-color: #f9f9f9;
+    color: var(--secondary-blue);
+    font-weight: 700;
+    text-align: right !important;
+    width: 160px;
+    position: sticky;
+    right: 0;
+    z-index: 5;
+}
+
+/*  تنسيق رأس الجدول (صور المنتجات والأزرار) */
+.product-top-info {
+    padding: 10px;
+}
+
+.img-placeholder {
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 15px;
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid #f1f1f1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.img-placeholder img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+}
+
+.remove-item {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+}
+
+.product-top-info h5 {
+        font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+     color: black;
+
+}
+.product-top-info h5:hover {
+    color: #F97316 !important;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.add-to-cart-btn {
+    background-color: var(  --primary-orange);
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-family: 'Cairo', sans-serif;
+    cursor: pointer;
+    width: 100%;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #e86300;
+    transform: translateY(-2px);
+}
+
+.disabled-btn {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* 8. تنسيق القيم (الأسعار والحالة) */
+.price-val {
+    color: var(--accent-green); 
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.in-stock {
+    color: var(--accent-green);
+    font-weight: 600;
+}
+
+.out-stock {
+    color: #ff4d4d;
+    font-weight: 600;
+}
+
+.review-stars {
+    color: #FFB21E; 
+    font-size: 18px;
+}
+
+@media screen and (max-width: 768px) {
+    .logo-brand { font-size: 32px; }
+    
+    .compare-main-table {
+        min-width: 650px;
+    }
+
+    .img-placeholder {
+        width: 120px;
+        height: 120px;
+    }
+
+    .sticky-col {
+        width: 120px;
+        font-size: 14px;
+    }
+
+
+    .add-to-cart-btn {
+        font-size: 13px;
+        padding: 10px 5px;
+    }
+
+    .price-val { font-size: 18px; }
+}
+@media screen and (max-width: 768px) {
+    .compare-page-container {
+        max-width: 95%; 
+        padding: 10px;
+    }
+}
+.compare-main-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2; 
+}
+
+.compare-main-table tbody tr:nth-child(odd) {
+    background-color: #ffffff; 
+}
+
+.compare-wrapper::-webkit-scrollbar {
+    height: 6px;
+}
+.compare-wrapper::-webkit-scrollbar-thumb {
+    background: var(--secondary);
+    border-radius: 10px;
+}
+
+
+/* end compare */
+
+
+
+
+/* start wishlist */
+/* الحاوية والجدول */
+.pety-list-wrapper {
+    width: 100%;
+    padding: 20px;
+    background: #fff;
+    font-family: 'Cairo', sans-serif;
+        max-width: 1000px; 
+    margin: 0 auto;    
+    padding: 20px;  
+}
+
+.pety-info {
+    flex: 3; 
+}
+
+
+/*  تنسيق جدول المقارنة */
+
+.pety-list-wrapper {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-radius: 15px;
+    overflow-x: auto;
+    border: 1px solid #f1f1f1;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+
+
+
+.pety-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: right;
+}
+
+.pety-container {
+    background: #b79090;          
+    border-radius: 8px;         
+    border: 1px solid #b3afaf;   
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05); 
+     max-width: 1100px;        
+    margin: 20px auto;        
+    background-color: #fff;
+    
+}
+   .pety-table thead th {
+    color: #777;
+    font-size: 14px;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    font-weight: 400;
+   
+  
+}
+.pety-table tbody tr:hover {
+    background-color: #cccccc51; }
+
+.pety-table {
+    width: 100%;
+    border-collapse: collapse; 
+}
+
+
+/* جعل صفوف المنتجات متباعدة قليلاً */
+.pety-table tbody tr {
+    border-bottom: 1px solid #f9f9f9; 
+}
+
+.pety-table tbody tr:last-child {
+    border-bottom: none; 
+}
+/* تفاصيل المنتج */
+.pety-product-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+.pety-product-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.pety-info h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+    margin: 0;
+}
+
+.pety-info p {
+    font-size: 12px;
+    color: #666;
+    margin: 5px 0 0;
+    max-width: 300px;
+}
+
+/* الأسعار */
+.pety-price {
+    display: flex;
+    flex-direction: column;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #bbb;
+    font-size: 12px;
+}
+
+.new-price {
+    color: #2BB3C0; 
+    font-weight: 700;
+    font-size: 18px;
+}
+
+
+.pety-status {
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.pety-status.in { color: #6CC24A; } 
+.pety-status.out { color: #ff4d4d; }
+
+/* الأزرار */
+.pety-btn-add  {
+    background-color: #F97316; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 13px;
+}
+.pety-btn-disabled {
+     font-size: 13px;
+}
+.pety-btn-add:hover { background-color: #e66700; }
+
+.pety-btn-disabled {
+    background-color: #eee;
+    color: #aaa;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: not-allowed;
+}
+
+.pety-remove {
+    background: none;
+    border: none;
+    color: #ddd;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.pety-remove:hover { color: #ff4d4d; }
+
+/* التجاوب */
+@media (max-width: 768px) {
+    .pety-table thead { display: none; }
+    .pety-table tr { 
+        display: flex; 
+        flex-direction: column; 
+        border-bottom: 2px solid #f4f4f4;
+        padding-bottom: 15px;
+    }
+}
+/* end wishlist */
+
+
+
+
